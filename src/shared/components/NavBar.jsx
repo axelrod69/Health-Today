@@ -1,13 +1,13 @@
 import '../styles/navBar.css'
 import MedicalIcon from '../../assets/icons/medical.svg?react'
 import DropDownIcon from '../../assets/icons/dropdown-icon.svg?react'
-import getScreenSize from '../hooks/useScreenSize'
+// import getScreenSize from '../hooks/useScreenSize'
 import { useLocalization } from '../../core/localization/LocalizationProvider'
 
 
 function NavBar() {
 
-    const { isMobile, isTablet, isLaptop } = getScreenSize()
+    // const { isMobile, isTablet, isLaptop } = getScreenSize()
     const { t, setLocale } = useLocalization()
 
     return (
