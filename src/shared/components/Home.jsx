@@ -10,7 +10,7 @@ import parthaPortrait from '../../assets/dr-partha-pratim-paul.png';
 
 function Home() {
 
-    const { isMobile, isTablet, isLaptop } = getScreenSize()
+    const { isMobile, isTablet } = getScreenSize()
     const { t } = useLocalization()
 
     const heroIcon = (
