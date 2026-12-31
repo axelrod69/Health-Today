@@ -78,10 +78,14 @@ function Footer() {
                 <div id="studioDialogDescription">
                     <p>We help people take their business and ideas online.</p>
                     <p>
-                        For websites and mobile applications, drop an E-mail on{' '}
-                        <a href="mailto:axelrodstudios8@gmail.com">axelrodstudios8@gmail.com</a>
-                        {' '}or leave a message on{' '}
-                        <a href="sms:+919831405393">+919831405393</a>
+                        For websites, mobile applications and end to end systems, visit{' '}
+                        <a
+                            href="https://www.axelrodstudios.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            www.axelrodstudios.com
+                        </a>
                     </p>
                 </div>
             </dialog>
