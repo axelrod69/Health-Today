@@ -78,7 +78,7 @@ function Footer() {
                 <div id="studioDialogDescription">
                     <p>We help people take their business and ideas online.</p>
                     <p>
-                        For websites, mobile applications and end to end systems, visit{' '}
+                        For Websites, Mobile Applications and End To End Systems, visit{' '}
                         <a
                             href="https://www.axelrodstudios.com"
                             target="_blank"
